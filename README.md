@@ -1,4 +1,4 @@
-# Smart Safety Helmet with Wireless GSM Communication
+# Smart Safety Helmet with Wireless GSM Communication (Hardware)
 
 An ESP32-based academic prototype that uses an SW-420 vibration sensor, SIM800L GSM module and NEO-6M GPS module to send emergency SMS alerts with location information.
 
