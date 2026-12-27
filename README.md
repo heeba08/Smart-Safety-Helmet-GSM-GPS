@@ -17,7 +17,7 @@ An ESP32-based academic prototype that uses an SW-420 vibration sensor, SIM800L 
 ## Components
 - ESP32 development board
 - SW-420 vibration sensor module
-- SIM800L GSM module and active SIM card
+- SIM800L GSM module and active SIM Card
 - NEO-6M GPS module
 - Suitable regulated power supplies, antennas and jumper wires
 
